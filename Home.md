@@ -10,9 +10,9 @@ A MATLAB App project which allows for the use of an audio interface for signal g
 
 ## Documentation
  - [Running an Experiment](Experiment)
- - [Signal Generation Options](Signal Generation Options)
- - [Experimental Outputs](Experimental Outputs)
- - [Saving Experimental Results](Saving Experimental Results)
- - [Using Experimental Configurations](Using Experimental Configurations) 
- - [Use of Simulation Tool](Use of Simulation Tool)
-  - [Simulation Tool Model](Simulation Tool Model)
+ - [Signal Generation Options](Signal-Generation-Options)
+ - [Experimental Outputs](Experimental-Outputs)
+ - [Saving Experimental Results](Saving-Experimental-Results)
+ - [Using Experimental Configurations](Using-Experimental-Configurations) 
+ - [Use of Simulation Tool](Use-of-Simulation-Tool)
+  - [Simulation Tool Model](Simulation-Tool-Model)
